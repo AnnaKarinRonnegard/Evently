@@ -46,6 +46,7 @@
   /* Gap */
   --gap-small: 0.25rem;
   --gap-medium: 0.5rem;
+  --gap-huge: 2rem;
 }
 
 /* ==========================================
@@ -110,6 +111,10 @@ h2 {
   font-size: var(--font-size-medium);
 }
 
+/* ==========================================
+        Header med nav
+   ========================================== */
+
 .header {
   padding: calc(var(--spacing) * 2);
   width: 100dvw;
@@ -120,8 +125,8 @@ h2 {
   display: inline-flex;
   align-items: center;
   /* justify-content: flex-start; */
-  .button1,
-  .button2, li{
+  .nav-bar,
+  .button {
     display: none;
   }
 }
@@ -131,7 +136,17 @@ h2 {
   display: flex;
   gap: var(--gap-small);
   align-items: center;
+  justify-content: flex-start;
   font-size: var(--font-size-medium);
+}
+
+.nav-bar {
+  justify-content: center;
+  align-items: center;
+  .content-flex {
+    gap: var(--gap-huge);
+  }
+  width: 100%;
 }
 
 .div-nav-icons {
@@ -141,6 +156,22 @@ h2 {
   align-items: center;
   justify-content: flex-end;
 }
+
+@media (min-width: 1024px) {
+  .nav {
+    .nav-bar {
+      display: flex;
+    }
+    .button {
+      display: block;
+    }
+    .hamburger-icon {
+      display: none;
+    }
+  }
+}
+
+
 
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
