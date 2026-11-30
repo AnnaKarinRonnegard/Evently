@@ -159,7 +159,7 @@ h2 {
 }
 
 .div-nav-end {
-  width: fit-content;
+  width: 100%;
   display: flex;
   gap: var(--gap-medium);
   align-items: center;
@@ -190,6 +190,9 @@ h2 {
     .nav-button {
       display: block;
     }
+  }
+  .div-nav-end {
+    width: fit-content;
   }
 }
 
