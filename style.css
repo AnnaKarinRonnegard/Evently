@@ -103,8 +103,36 @@ h1 {
 }
 
 h2 {
-    font-size: var(--font-size-medium);
+  font-size: var(--font-size-medium);
 }
+
+.header {
+  padding: calc(var(--spacing) * 2);
+  width: 100dvw;
+}
+
+.nav {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  /* justify-content: flex-start; */
+  .button1,
+  .button2, li{
+    display: none;
+  }
+}
+
+.log {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.div-nav-icons {
+  width: 100%;
+  justify-content: flex-end;
+}
+
 
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
