@@ -42,6 +42,10 @@
 
   /* Spacing */
   --spacing: 0.25rem;
+
+  /* Gap */
+  --gap-small: 0.25rem;
+  --gap-medium: 0.5rem;
 }
 
 /* ==========================================
@@ -125,14 +129,18 @@ h2 {
 .log {
   width: 100%;
   display: flex;
+  gap: var(--gap-small);
   align-items: center;
+  font-size: var(--font-size-medium);
 }
 
 .div-nav-icons {
+  display: flex;
+  gap: var(--gap-medium);
   width: 100%;
+  align-items: center;
   justify-content: flex-end;
 }
-
 
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
