@@ -131,7 +131,6 @@ h2 {
    ========================================== */
 
 .header {
-  background-color: var(--gray-50);
   padding: var(--padding-medium);
   width: min(100dvw, 900px);
   margin: auto;
@@ -199,11 +198,35 @@ h2 {
    ========================================== */
 .main {
   width: 100dvw;
-  padding: var(--padding-medium);
 }
-  
+
 .main-articel {
-  background-color: var(--gray-50);
+  width: min(100%, 900px);
+  margin: auto;
+}
+
+.fieldset {
+  background-color: var(--gray-100);
+  border: none;
+  width: 100%;
+}
+
+.form {
+  width: min(100%, 900px);
+  margin: auto;
+}
+
+.section {
+  width: min(100%, 900px);
+  margin: auto;
+}
+
+.main-footer {
+  background-color: var(--gray-100);
+  width: 100%;
+}
+
+.main-footer-content {
   width: min(100%, 900px);
   margin: auto;
 }
