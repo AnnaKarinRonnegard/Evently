@@ -4,12 +4,13 @@
   --font-poppins: "Poppins", system-ui, -apple-system, sans-serif;
 
   /* Font-size */
-  --font-size-big: clamp(1.8rem, 5.6dvw, 5rem);
+  --font-size-big: clamp(2.5rem, 5.7dvw, 4.5rem);
   --font-size-medium: 1.5rem;
   --font-size-small: 1.125rem;
   --font-size-mini: 1.0625rem;
 
   /* Font-wight */
+  --font-weight-bolder: 900;
   --font-weight-bold: 700;
 
   /* Brand Colors */
@@ -52,11 +53,12 @@
 
   /* Margin */
   --margin-large: calc(var(--spacing) * 8);
+  --margin-medium-large: calc(var(--spacing) * 6);
   --margin-medium: calc(var(--spacing) * 4);
   --margin-small: calc(var(--spacing) * 2);
 
   /* Gap */
-  --gap-huge: calc(var(--spacing) * 6);
+  --gap-large: calc(var(--spacing) * 6);
   --gap-medium: calc(var(--spacing) * 2);
   --gap-small: var(--spacing);
 }
@@ -74,24 +76,26 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-poppins);
+  font-family: var(--font-inter);
   text-wrap: pretty;
   line-height: 1.1;
 }
 
 p {
+  font-family: var(--font-inter);
   font-size: var(--font-size-mini);
   line-height: 1.1;
   text-wrap: pretty;
 }
 
 li {
+  font-family: var(--font-inter);
   line-height: 1.8;
 }
 
 h1 {
   font-size: var(--font-size-big);
-  font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bolder);
 }
 
 h2 {
@@ -99,6 +103,7 @@ h2 {
 }
 
 .button {
+  font-family: var(--font-inter);
   word-wrap: nowrap;
   /* width: fit-content; */
   justify-content: center;
@@ -166,7 +171,7 @@ h2 {
   ul {
     font-size: var(--font-size-small);
     display: flex;
-    gap: var(--gap-huge);
+    gap: var(--gap-large);
     /* margin-inline: calc(var(--spacing) * 1); */
   }
   li[aria-current="page"] {
@@ -212,11 +217,15 @@ h2 {
   width: min(100%, 900px);
   margin: auto;
   grid-template-columns: 1fr;
+  h1 {
+      margin-block: var(--margin-medium-large);
+    }
   .main-articel-div2 {
     width: fit-content;
     padding-block: var(--spacing);
     padding-inline: var(--padding-medium);
     margin-block: var(--margin-medium);
+    font-family: var(--font-inter);
     font-size: var(--font-size-small);
     background-color: oklch(from var(--gray-100) 96% c h);
     color: var(--blue-800);
@@ -231,6 +240,7 @@ h2 {
       margin: var(--spacing);
     }
     .button2 {
+      font-family: var(--font-inter);
       width: 12rem;
       border: solid calc(var(--spacing) * 0.5);
       background-color: unset;
@@ -330,7 +340,7 @@ h2 {
 }
 
 .footer-articel2 {
-  margin-block-start: calc(var(--spacing) * 6);
+  margin-block-start: var(--margin-medium-large);
   ul {
     font-size: var(--font-size-mini);
     margin-block-start: var(--margin-small);
@@ -341,7 +351,7 @@ h2 {
 }
 
 .footer-aside {
-  margin-block-start: calc(var(--spacing) * 6);
+  margin-block-start: var(--margin-medium-large);
   flex-direction: column;
   width: 50%;
   ul {
