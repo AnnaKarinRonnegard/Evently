@@ -257,10 +257,11 @@ h2 {
 }
 
 .footer-articel2 {
-  div {
+  section {
     width: 50%;
   }
 }
+
 .footer-aside {
   width: 50%;
 }
