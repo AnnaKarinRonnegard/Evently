@@ -257,6 +257,7 @@ h2 {
     flex-direction: row;
   }
   .footer-articel1 {
+    padding-inline-end: calc(var(--spacing) * 2);
     justify-content: center;
     width: 40%;
   }
