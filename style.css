@@ -4,7 +4,7 @@
   --font-poppins: "Poppins", system-ui, -apple-system, sans-serif;
 
   /* Font-size */
-  --font-size-big: clamp(1.8rem, 9.6vw, 2.4rem);
+  --font-size-big: clamp(1.8rem, 5.6dvw, 5rem);
   --font-size-medium: 1.5rem;
   --font-size-small: 1.125rem;
   --font-size-mini: 1.0625rem;
@@ -203,6 +203,15 @@ h2 {
 .main-articel {
   width: min(100%, 900px);
   margin: auto;
+  .main-articel-div1 {
+    width: fit-content;
+    padding-block: var(--spacing);
+    padding-inline: calc(var(--spacing) * 3);
+    margin-block: calc(var(--spacing) * 4);
+    font-size: var(--font-size-small);
+    background-color: oklch(from var(--gray-100) 96% c h);
+    color: var(--blue-800);
+  }
 }
 
 .fieldset {
