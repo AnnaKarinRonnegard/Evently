@@ -257,6 +257,7 @@ h2 {
     flex-direction: row;
   }
   .footer-articel1 {
+    justify-content: center;
     width: 40%;
   }
   .footer-articel2 {
