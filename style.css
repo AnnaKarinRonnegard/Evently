@@ -104,6 +104,7 @@ h6 {
 }
 
 p {
+  font-size: var(--font-size-mini);
   text-wrap: pretty;
 }
 
@@ -182,6 +183,7 @@ h2 {
   width: 100%;
   align-items: center;
   ul {
+    font-size: var(--font-size-small);
     display: flex;
     gap: var(--gap-huge);
     /* margin-inline: calc(var(--spacing) * 1); */
