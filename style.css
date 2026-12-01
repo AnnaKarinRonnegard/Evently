@@ -52,7 +52,6 @@
   --gap-small: var(--spacing);
   --gap-medium: calc(var(--spacing) * 2);
   --gap-huge: calc(var(--spacing) * 8);
-
 }
 
 /* ==========================================
@@ -215,6 +214,33 @@ h2 {
   }
   .nav-group {
     width: fit-content;
+  }
+}
+
+/* ==========================================
+        Footer
+   ========================================== */
+
+.footer {
+  background-color: var(--gray-950);
+  padding: var(--padding-medium);
+  width: 100dvw;
+}
+
+.footer-container {
+  width: 100%;
+  flex-direction: column;
+  color: var(--gray-50);
+  *:first-child {
+    width: 100%;
+  }
+  div:not(*:first-child) {
+    div {
+      width: 50%;
+    }
+  }
+  *:last-child {
+    width: 50%;
   }
 }
 
