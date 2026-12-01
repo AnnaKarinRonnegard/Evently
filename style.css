@@ -5,7 +5,7 @@
 
   /* Font-size */
   --font-size-big: clamp(1.8rem, 9.6vw, 2.4rem);
-  --font-size-medium: 1.53rem;
+  --font-size-medium: 1.5rem;
   --font-size-small: 1.125rem;
   --font-size-mini: 1.0625rem;
 
@@ -233,17 +233,36 @@ h2 {
   width: 100%;
   flex-direction: column;
   color: var(--gray-50);
-  *:first-child {
+}
+
+.footer-articel1 {
+  flex-direction: column;
+  gap: var(--gap-medium);
+  width: 100%;
+  :first-child {
+    width: fit-content;
+    gap: var(--gap-medium);
+    align-items: center;
+    font-size: var(--font-size-medium);
+    font-weight: var(--font-weight-bold);
+  }
+  :nth-child(2) {
     width: 100%;
   }
-  div:not(*:first-child) {
-    div {
-      width: 50%;
-    }
+  .articel1-icons {
+    width: fit-content;
+    padding: var(--spacing);
+    gap: var(--gap-medium);
   }
-  *:last-child {
+}
+
+.footer-articel2 {
+  div {
     width: 50%;
   }
+}
+.footer-aside {
+  width: 50%;
 }
 
 /* Custom premium scrollbar */
