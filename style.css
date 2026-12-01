@@ -113,6 +113,29 @@ h2 {
   font-size: var(--font-size-medium);
 }
 
+
+.content-grid {
+  display: grid;
+}
+
+.content-flex {
+  display: flex;
+}
+
+.button {
+  word-wrap: nowrap;
+  /* width: fit-content; */
+  justify-content: center;
+  text-align: center;
+  font-size: var(--font-size-small);
+  background-color: var(--blue-800);
+  color: var(--gray-50);
+  border-radius: var(--spacing);
+  margin-inline-start: calc(var(--spacing) * 3);
+  padding-block: calc(var(--spacing) * 1.4);
+}
+
+
 /* ==========================================
         Header med nav
    ========================================== */
@@ -128,12 +151,12 @@ h2 {
   display: inline-flex;
   align-items: center;
   .nav-bar,
-  .nav-button {
+  .button {
     display: none;
   }
 }
 
-.div-nav-log {
+.nav-log {
   width: fit-content;
   display: flex;
   justify-content: flex-start;
@@ -158,23 +181,12 @@ h2 {
   }
 }
 
-.div-nav-end {
+.nav-group {
   width: 100%;
   display: flex;
   gap: var(--gap-medium);
   align-items: center;
   justify-content: flex-end;
-}
-
-.nav-button {
-  width: calc(var(--spacing) * 40);
-  text-align: center;
-  font-size: var(--font-size-small);
-  background-color: var(--blue-800);
-  color: var(--gray-50);
-  border-radius: var(--spacing);
-  margin-inline-start: calc(var(--spacing) * 3);
-  padding-block: calc(var(--spacing) * 1.4);
 }
 
 @media (min-width: 1024px) {
@@ -187,11 +199,12 @@ h2 {
     .hamburger-icon {
       display: none;
     }
-    .nav-button {
+    .button {
+      width: 10rem;
       display: block;
     }
   }
-  .div-nav-end {
+  .nav-group {
     width: fit-content;
   }
 }
@@ -215,22 +228,8 @@ h2 {
   background: var(--purple-400);
 }
 
-.content-grid {
-  --padding-inline: calc(var(--spacing) * 6);
-  --content-max-width: 75rem;
-
-  display: grid;
-}
-
-.content-flex {
-  --padding-inline: calc(var(--spacing) * 2);
-  --content-max-width: 75rem;
-
-  display: flex;
-}
-
 /* Screen-reader utility (Visually Hidden) */
-.visually-hidden {
+/* .visually-hidden {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -240,4 +239,4 @@ h2 {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
-}
+} */
