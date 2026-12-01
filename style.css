@@ -251,6 +251,22 @@ h2 {
   }
 }
 
+@media (min-width: 1024px) {
+  .footer-container {
+    width: 100%;
+    flex-direction: row;
+  }
+  .footer-articel1 {
+    width: 40%;
+  }
+  .footer-articel2 {
+    width: 40%;
+  }
+  .footer-aside {
+    width: 20%;
+  }
+}
+
 /* Custom premium scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
