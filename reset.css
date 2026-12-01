@@ -1,0 +1,30 @@
+/* ==========================================
+    Basic reset & typography
+   ========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* html {
+  color-scheme: dark light;
+} */
