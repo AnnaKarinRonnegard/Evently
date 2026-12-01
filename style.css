@@ -51,7 +51,8 @@
   /* Gap */
   --gap-small: var(--spacing);
   --gap-medium: calc(var(--spacing) * 2);
-  --gap-huge: calc(var(--spacing) * 10);
+  --gap-huge: calc(var(--spacing) * 8);
+
 }
 
 /* ==========================================
