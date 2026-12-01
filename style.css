@@ -74,7 +74,12 @@ h6 {
 
 p {
   font-size: var(--font-size-mini);
+  line-height: 1.1;
   text-wrap: pretty;
+}
+
+li {
+  line-height: 1.8;
 }
 
 h1 {
@@ -226,13 +231,24 @@ h2 {
 }
 
 .footer-articel2 {
+  margin-block-start: calc(var(--spacing) * 6);
+  ul {
+    font-size: var(--font-size-mini);
+    margin-block-start: calc(var(--spacing) * 2);
+  }
   section {
     width: 50%;
   }
 }
 
 .footer-aside {
+  margin-block-start: calc(var(--spacing) * 6);
+  flex-direction: column;
   width: 50%;
+  ul {
+    font-size: var(--font-size-mini);
+    margin-block-start: calc(var(--spacing) * 2);
+  }
 }
 
 /* Custom premium scrollbar */
