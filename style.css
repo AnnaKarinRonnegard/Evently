@@ -45,10 +45,13 @@
   /* Spacing */
   --spacing: 0.25rem;
 
+   /* Padding */
+  --padding-medium: calc(var(--spacing) * 8);
+
   /* Gap */
-  --gap-small: 0.25rem;
-  --gap-medium: 0.5rem;
-  --gap-huge: 2.5rem;
+  --gap-small: var(--spacing);
+  --gap-medium: calc(var(--spacing) * 2);
+  --gap-huge: calc(var(--spacing) * 10);
 }
 
 /* ==========================================
@@ -132,7 +135,7 @@ h2 {
   color: var(--gray-50);
   border-radius: var(--spacing);
   margin-inline-start: calc(var(--spacing) * 3);
-  padding-block: calc(var(--spacing) * 1.4);
+  padding-block: calc(var(--spacing) * 1.5);
 }
 
 
@@ -142,7 +145,7 @@ h2 {
 
 .header {
   background-color: var(--gray-50);
-  padding: calc(var(--spacing) * 2);
+  padding: var(--padding-medium);
   width: 100dvw;
 }
 
