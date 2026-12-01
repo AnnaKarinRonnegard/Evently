@@ -194,6 +194,15 @@ h2 {
 }
 
 /* ==========================================
+        Main
+   ========================================== */
+
+
+
+
+
+
+/* ==========================================
         Footer
    ========================================== */
 
@@ -270,7 +279,7 @@ h2 {
 }
 
 /* Custom premium scrollbar */
-::-webkit-scrollbar {
+/* ::-webkit-scrollbar {
   width: 10px;
 }
 
@@ -286,7 +295,7 @@ h2 {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--purple-400);
-}
+} */
 
 /* Screen-reader utility (Visually Hidden) */
 /* .visually-hidden {
