@@ -45,7 +45,7 @@
   /* Spacing */
   --spacing: 0.25rem;
 
-   /* Padding */
+  /* Padding */
   --padding-medium: calc(var(--spacing) * 8);
 
   /* Gap */
@@ -116,15 +116,6 @@ h2 {
   font-size: var(--font-size-medium);
 }
 
-
-.content-grid {
-  display: grid;
-}
-
-.content-flex {
-  display: flex;
-}
-
 .button {
   word-wrap: nowrap;
   /* width: fit-content; */
@@ -138,6 +129,27 @@ h2 {
   padding-block: calc(var(--spacing) * 1.5);
 }
 
+/*** Utility classer ***/
+
+.content-grid {
+  display: grid;
+}
+
+.content-flex {
+  display: flex;
+}
+
+.content-flex-start {
+  justify-content: flex-start;
+}
+
+.content-flex-center {
+  justify-content: center;
+}
+
+.content-flex-end {
+  justify-content: flex-end;
+}
 
 /* ==========================================
         Header med nav
@@ -151,7 +163,6 @@ h2 {
 
 .nav {
   width: 100%;
-  display: inline-flex;
   align-items: center;
   .nav-bar,
   .button {
@@ -161,8 +172,6 @@ h2 {
 
 .nav-log {
   width: fit-content;
-  display: flex;
-  justify-content: flex-start;
   gap: var(--gap-small);
   align-items: center;
   font-size: var(--font-size-medium);
@@ -171,9 +180,7 @@ h2 {
 
 .nav-bar {
   width: 100%;
-  display: inline-flex;
   align-items: center;
-  justify-content: center;
   ul {
     display: flex;
     gap: var(--gap-huge);
@@ -186,10 +193,8 @@ h2 {
 
 .nav-group {
   width: 100%;
-  display: flex;
   gap: var(--gap-medium);
   align-items: center;
-  justify-content: flex-end;
 }
 
 @media (min-width: 1024px) {
