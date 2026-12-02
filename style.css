@@ -505,6 +505,10 @@ h3 {
 
 .footer-articel2 {
   margin-block-start: var(--margin-medium-large);
+  h2 {
+    font-size: var(--font-size-medium);
+    font-weight: var(--font-weight-bold);
+  }
   ul {
     font-size: var(--font-size-mini);
     margin-block-start: var(--margin-small);
@@ -518,6 +522,10 @@ h3 {
   margin-block-start: var(--margin-medium-large);
   flex-direction: column;
   width: 50%;
+  h2 {
+    font-size: var(--font-size-medium);
+    font-weight: var(--font-weight-bold);
+  }
   ul {
     font-size: var(--font-size-mini);
     margin-block-start: var(--margin-small);
