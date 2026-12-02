@@ -68,7 +68,6 @@
 
 body {
   font-family: var(--font-inter);
-  color: var(--gray-900);
 }
 
 h1,
@@ -550,25 +549,6 @@ h3 {
     width: 20%;
   }
 }
-
-/* Custom premium scrollbar */
-/* ::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--gray-50);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--gray-300);
-  border-radius: 5px;
-  border: 2px solid var(--gray-50);
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: var(--purple-400);
-} */
 
 /* Screen-reader utility (Visually Hidden) */
 /* .visually-hidden {
