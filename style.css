@@ -5,6 +5,7 @@
 
   /* Font-size */
   --font-size-big: clamp(2.45rem, 5.7dvw, 4.5rem);
+  --font-size-medium-big: 1.5rem;
   --font-size-medium: 1.25rem;
   --font-size-small: 1.125rem;
   --font-size-mini: 1.0625rem;
@@ -97,6 +98,11 @@ h1 {
 
 h2 {
   font-size: var(--font-size-medium);
+}
+
+h3 {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-medium-big);
 }
 
 .button {
@@ -262,11 +268,10 @@ h2 {
   padding: var(--padding-large);
   margin: auto;
   .main-section-div1 {
+    margin-block-end: var(--margin-medium);
     align-items: center;
     width: 100%;
-    h2 {
-      margin-inline-start: var(--margin-small);
-      font-weight: var(--font-weight-bold);
+    h3 {
       text-wrap: nowrap;
       width: fit-content;
     }
@@ -274,6 +279,7 @@ h2 {
       width: 100%;
     }
     .button {
+      padding-inline: 0;
       font-size: var(--font-size-mini);
       color: var(--blue-800);
       background-color: unset;
@@ -284,8 +290,8 @@ h2 {
 
 .main-section-cards {
   grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--gap-medium);
   .card {
-    margin: var(--margin-small);
     border: solid 0.0625rem var(--gray-300);
     border-radius: var(--spacing);
     img {
