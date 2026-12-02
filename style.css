@@ -257,9 +257,20 @@ h2 {
   margin: auto;
 }
 
-.section {
+.main-section {
   width: min(100%, 900px);
+  padding: var(--padding-large);
   margin: auto;
+}
+
+.main-section-cards {
+  grid-template-columns: 1fr 1fr 1fr;
+  .card {
+    flex-direction: column;
+  img {
+    width: 100%;
+  }
+}
 }
 
 .main-footer {
