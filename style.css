@@ -245,12 +245,15 @@ h3 {
       color: var(--blue-800);
     }
   }
+
   .main-articel-figures {
-    display: flex;
     gap: var(--gap-medium);
     img {
       border-radius: 0.5rem;
       width: 100%;
+    }
+    .figure-group {
+      gap: var(--gap-medium);
     }
   }
 }
@@ -296,7 +299,7 @@ h3 {
     border: solid 0.0625rem var(--gray-300);
     border-radius: var(--spacing);
     img {
-      width: 100%;
+      width: fit-content;
     }
     div {
       padding: var(--padding-medium);
@@ -342,8 +345,27 @@ h3 {
       width: 100%;
     }
   }
+  .main-articel-figures {
+    img {
+      border-radius: 0.5rem;
+      width: 100%;
+      height: 100%;
+    }
+    :first-child {
+      width: 50%;
+    }
+    .figure-group {
+      gap: var(--gap-medium);
+      width: 50%;
+      :first-child {
+        width: 2/5;
+      }
+      :last-child {
+        width: 3/5;
+      }
+    }
+  }
 }
-
 
 @media (min-width: 768px) {
   .main-section {
@@ -377,7 +399,6 @@ h3 {
   }
 }
 
-
 @media (min-width: 1024px) {
   .main-section {
     .main-section-div1 {
@@ -388,14 +409,12 @@ h3 {
   }
 }
 
-
 @media (min-width: 1024px) {
   .main-section-cards {
     grid-template-columns: 1fr 1fr 1fr;
     gap: var(--gap-medium);
   }
 }
-
 
 @media (min-width: 1024px) {
   .main-footer-content {
@@ -421,7 +440,6 @@ h3 {
     }
   }
 }
-
 
 /* ==========================================
         Footer
