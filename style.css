@@ -207,10 +207,10 @@ h2 {
    ========================================== */
 .main {
   width: 100dvw;
-  padding: var(--padding-large);
 }
 
 .main-articel {
+  padding: var(--padding-large);
   width: min(100%, 900px);
   margin: auto;
   grid-template-columns: 1fr;
@@ -268,8 +268,26 @@ h2 {
 }
 
 .main-footer-content {
+  padding-inline: calc(var(--padding-large) * 2);
+  padding-block-end: calc(var(--padding-large) * 2);
   width: min(100%, 900px);
   margin: auto;
+  svg {
+    margin-block-start: calc(var(--margin-large) * 2);
+    margin-block-end: var(--margin-large);
+  }
+  h2 {
+    font-weight: var(--font-weight-bold);
+    margin-block-end: var(--margin-small);
+  }
+  p {
+    text-align: center;
+  }
+  .main-footer-section {
+    margin-inline: var(--margin-medium);
+    flex-direction: column;
+    align-items: center;
+  }
 }
 
 @media (min-width: 768px) {
