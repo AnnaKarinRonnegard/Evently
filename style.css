@@ -100,8 +100,8 @@ h2 {
 }
 
 .button {
+  width: fit-content;
   word-wrap: nowrap;
-  /* width: fit-content; */
   justify-content: center;
   text-align: center;
   font-size: var(--font-size-small);
@@ -110,6 +110,7 @@ h2 {
   border-radius: var(--spacing);
   margin-inline-start: calc(var(--spacing) * 3);
   padding-block: calc(var(--spacing) * 1.5);
+  padding-inline: var(--padding-medium);
 }
 
 /*** Utility classer ***/
@@ -168,7 +169,6 @@ h2 {
     font-size: var(--font-size-small);
     display: flex;
     gap: var(--gap-large);
-    /* margin-inline: calc(var(--spacing) * 1); */
   }
   li[aria-current="page"] {
     color: var(--blue-800);
@@ -191,8 +191,9 @@ h2 {
     .hamburger-icon {
       display: none;
     }
+
     .button {
-      width: 10rem;
+      text-wrap: nowrap;
       display: block;
     }
   }
@@ -214,8 +215,8 @@ h2 {
   margin: auto;
   grid-template-columns: 1fr;
   h1 {
-      margin-block: var(--margin-medium-large);
-    }
+    margin-block: var(--margin-medium-large);
+  }
   .main-articel-div2 {
     width: fit-content;
     padding-block: var(--spacing);
@@ -227,15 +228,12 @@ h2 {
   }
   .articel-section-buttons {
     margin-block: var(--margin-large);
-    width: 15rem;
     flex-direction: column;
     gap: var(--gap-medium);
     .button {
-      width: 15rem;
       margin: var(--spacing);
     }
     .button2 {
-      width: 12rem;
       border: solid calc(var(--spacing) * 0.5);
       background-color: unset;
       color: var(--blue-800);
