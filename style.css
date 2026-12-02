@@ -286,20 +286,6 @@ h3 {
   }
 }
 
-@media (min-width: 1024px) {
-  .main-section {
-    padding: var(--padding-large);
-    .main-section-div1 {
-      margin-block-end: var(--margin-medium);
-      align-items: center;
-      width: 100%;
-      h3 {
-        text-wrap: nowrap;
-      }
-    }
-  }
-}
-
 .main-section-cards {
   grid-template-columns: 1fr;
   gap: var(--gap-large);
@@ -312,13 +298,6 @@ h3 {
     div {
       padding: var(--padding-medium);
     }
-  }
-}
-
-@media (min-width: 1024px) {
-  .main-section-cards {
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: var(--gap-medium);
   }
 }
 
@@ -362,6 +341,29 @@ h3 {
   }
 }
 
+
+@media (min-width: 768px) {
+  .main-section {
+    .main-section-div1 {
+      h3 {
+        text-wrap: nowrap;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .main-section-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 768px) {
+  .main-footer-content {
+    display: flex;
+  }
+}
+
 @media (min-width: 1024px) {
   .main-articel {
     grid-template-columns: 1fr 1fr;
@@ -372,11 +374,25 @@ h3 {
   }
 }
 
-@media (min-width: 768px) {
-  .main-footer-content {
-    display: flex;
+
+@media (min-width: 1024px) {
+  .main-section {
+    .main-section-div1 {
+      h3 {
+        text-wrap: nowrap;
+      }
+    }
   }
 }
+
+
+@media (min-width: 1024px) {
+  .main-section-cards {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--gap-medium);
+  }
+}
+
 
 @media (min-width: 1024px) {
   .main-footer-content {
@@ -402,6 +418,7 @@ h3 {
     }
   }
 }
+
 
 /* ==========================================
         Footer
