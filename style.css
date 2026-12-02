@@ -277,6 +277,7 @@ h2 {
     margin-block-end: var(--margin-large);
   }
   h2 {
+    text-align: center;
     font-weight: var(--font-weight-bold);
     margin-block-end: var(--margin-small);
   }
@@ -314,7 +315,32 @@ h2 {
 @media (min-width: 768px) {
   .main-footer-content {
     display: flex;
+  }
 }
+
+@media (min-width: 1024px) {
+  .main-footer-content {
+    padding-inline: var(--padding-medium);
+    padding-block: calc(var(--padding-large) * 1.5);
+    svg {
+      width: 5rem;
+      margin-inline-end: var(--margin-medium-large);
+    }
+    div {
+      display: flex;
+      flex-direction: column;
+      align-self: flex-start;
+    }
+    h2 {
+      text-align: start;
+    }
+    p {
+      text-align: start;
+    }
+    .main-footer-section {
+      flex-direction: row;
+    }
+  }
 }
 
 /* ==========================================
