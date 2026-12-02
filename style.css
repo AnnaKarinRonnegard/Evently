@@ -261,16 +261,40 @@ h2 {
   width: min(100%, 900px);
   padding: var(--padding-large);
   margin: auto;
+  .main-section-div1 {
+    align-items: center;
+    width: 100%;
+    h2 {
+      margin-inline-start: var(--margin-small);
+      font-weight: var(--font-weight-bold);
+      text-wrap: nowrap;
+      width: fit-content;
+    }
+    .button-container {
+      width: 100%;
+    }
+    .button {
+      font-size: var(--font-size-mini);
+      color: var(--blue-800);
+      background-color: unset;
+    }
+  }
 }
+
 
 .main-section-cards {
   grid-template-columns: 1fr 1fr 1fr;
   .card {
-    flex-direction: column;
-  img {
-    width: 100%;
+    margin: var(--margin-small);
+    border: solid 0.0625rem var(--gray-300);
+    border-radius: var(--spacing);
+    img {
+      width: 100%;
+    }
+    div {
+      padding: var(--padding-medium);
+    }
   }
-}
 }
 
 .main-footer {
