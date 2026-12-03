@@ -644,6 +644,7 @@ h3 {
     width: 100%;
   }
   .footer-articel1-icons {
+    margin-block-start: var(--margin-small);
     width: fit-content;
     gap: var(--gap-medium);
   }
