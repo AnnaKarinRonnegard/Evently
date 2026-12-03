@@ -346,11 +346,22 @@ h3 {
   .card {
     border: solid 0.0625rem var(--gray-300);
     border-radius: calc(var(--spacing) * 2);
+    .heart-image {
+      position: relative;
+      display: inline-block;
+    }
     img {
       border-top-left-radius: calc(var(--spacing) * 2);
       border-top-right-radius: calc(var(--spacing) * 2);
       aspect-ratio: 5/3;
-      width: 100%;
+      width:fit-content;
+    }
+    .heart {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      z-index: 10;
+      color: white;
     }
     .card-div1 {
       width: 100%;
