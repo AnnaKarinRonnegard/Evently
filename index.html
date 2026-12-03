@@ -121,25 +121,35 @@
 
         <section class="section-forms-container">
             <div class="section-forms-content">
-            <fieldset class="fieldset">
-                <legend class="legend">Hitta rätt evenemang</legend>
-                <div class="section-forms">
-                    <div class="forms-grupp1">
-                        Sökord
-                        Kategori
-                        Alla kategorier
-                        Konsert
-                        Marknad
-                        Workshop
-                        Familj
-                        Sport / Hälsa
-                    </div>
-                    <div class="forms-grupp2">
-                        Datum
-                        Sök evenemang
-                    </div>
-                </div>
-            </fieldset>
+                <fieldset>
+                    <legend>Hitta rätt evenemang</legend>
+                    <form class="content-flex section-forms" action="#" method="get">
+
+                        <div class="content-flex forms-group1">
+                            <label for="search-id">Sökord</label>
+                            <input type="text" id="search-id" name="search" maxlength="50"
+                                placeholder="Sök på t.ex konsert, yoga..." autocomplete>
+
+                            <label for="category-id">Kategori</label>
+                            <select id="category-id" name="portions" aria-describedby="category-help">
+                                <option value="">Alla kategorier</option>
+                                <option value="2">Konsert</option>
+                                <option value="2">Marknad</option>
+                                <option value="4">Workshop</option>
+                                <option value="8">Familj</option>
+                                <option value="8">Sport / Hälsa</option>
+                            </select>
+                            <p id="category-help">Ange kategori</p>
+                        </div>
+
+                        <div class="content-flex forms-group2">
+                            <label for="date-id">Datum</label>
+                            <input type="date" id="date-id" name="date">
+                            <div class="button">Sök evenemang</div>
+                        </div>
+
+                    </form>
+                </fieldset>
             </div>
         </section>
 

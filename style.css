@@ -265,17 +265,47 @@ h3 {
   background-color: var(--gray-100);
   .section-forms-content {
     width: min(100%, 1000px);
-    padding: var(--padding-large);
+    padding: calc(var(--padding-large) * 2);
     margin: auto;
-  }
-  .fieldset {
-    border: none;
-    width: 100%;
-  }
-  .legend {
-    background-color: var(--gray-100);
-    width: 100%;
-    font-size: var(--font-size-medium-big);
+
+    fieldset {
+      width: 100%;
+       border: none;
+    }
+    legend {
+      background-color: var(--gray-100);
+      width: 100%;
+      margin-block-end: var(--margin-medium);
+      font-size: var(--font-size-medium-big);
+      font-weight: var(--font-weight-bold);
+    }
+
+    label {
+      font-weight: var(--font-weight-bold);
+    }
+
+    input, select {
+      padding: var(--spacing);
+      margin-block-start: var(--margin-small);
+      margin-block-end: var(--margin-medium);
+    }
+    
+    .section-forms {
+      flex-direction: column;
+      font-size: var(--font-size-small);
+      .forms-group1 {
+        flex-direction: column;
+        #category-help {
+          display: none;
+        }
+      }
+      .forms-group2 {
+        flex-direction: column;
+      }
+    }
+    .button {
+      width: 100%;
+    }
   }
 }
 
