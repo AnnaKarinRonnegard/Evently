@@ -5,5 +5,3 @@
 * All rights reserved. These materials are not covered by my chosen license, COPYLEFT.
 
 ### Code: My original contributions are licensed under the COPYLEFT License.
-
-* Third-Party Materials: Third-party resources remain subject to their respective licenses and attribution requirements.
