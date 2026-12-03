@@ -218,7 +218,7 @@ h3 {
   width: 100dvw;
 }
 
-.main-articel {
+.main-articel-container {
   padding: var(--padding-large);
   width: min(100%, 1000px);
   margin: auto;
@@ -235,7 +235,7 @@ h3 {
     background-color: oklch(from var(--gray-100) 96% c h);
     color: var(--purple-800);
   }
-  .articel-section-buttons {
+  .main-articel-section-buttons {
     margin-block: var(--margin-large);
     flex-direction: column;
     gap: var(--gap-medium);
@@ -261,11 +261,14 @@ h3 {
 }
 
 .section-forms-container {
-  width: min(100%, 1000px);
-  padding: var(--padding-large);
-  margin: auto;
+  width: 100dvw;
+  background-color: var(--gray-100);
+  .section-forms-content {
+    width: min(100%, 1000px);
+    padding: var(--padding-large);
+    margin: auto;
+  }
   .fieldset {
-    background-color: var(--gray-100);
     border: none;
     width: 100%;
   }
@@ -371,8 +374,8 @@ h3 {
 }
 
 @media (min-width: 768px) {
-  .main-articel {
-    .articel-section-buttons {
+  .main-articel-container {
+    .main-articel-section-buttons {
       margin-block: var(--margin-medium);
       flex-direction: row;
       display: flex;
@@ -421,7 +424,7 @@ h3 {
 }
 
 @media (min-width: 1024px) {
-  .main-articel {
+  .main-articel-container {
     margin-block-end: var(--margin-large);
     grid-template-columns: 1fr 1fr;
   }
