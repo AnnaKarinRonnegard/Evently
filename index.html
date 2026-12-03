@@ -126,25 +126,30 @@
                     <form class="content-flex section-forms" action="#" method="get">
 
                         <div class="content-flex forms-group1">
-                            <label for="search-id">Sökord</label>
-                            <input type="text" id="search-id" name="search" maxlength="50"
-                                placeholder="Sök på t.ex konsert, yoga..." autocomplete>
-
-                            <label for="category-id">Kategori</label>
-                            <select id="category-id" name="portions" aria-describedby="category-help">
-                                <option value="">Alla kategorier</option>
-                                <option value="2">Konsert</option>
-                                <option value="2">Marknad</option>
-                                <option value="4">Workshop</option>
-                                <option value="8">Familj</option>
-                                <option value="8">Sport / Hälsa</option>
-                            </select>
-                            <p id="category-help">Ange kategori</p>
+                            <div class="forms-group1-div1">
+                                <label for="search-id">Sökord</label>
+                                <input type="text" id="search-id" name="search" maxlength="50"
+                                    placeholder="Sök på t.ex konsert, yoga..." autocomplete>
+                            </div>
+                            <div class="forms-group1-div2">
+                                <label for="category-id">Kategori</label>
+                                <select id="category-id" name="portions" aria-describedby="category-help">
+                                    <option value="">Alla kategorier</option>
+                                    <option value="2">Konsert</option>
+                                    <option value="2">Marknad</option>
+                                    <option value="4">Workshop</option>
+                                    <option value="8">Familj</option>
+                                    <option value="8">Sport / Hälsa</option>
+                                </select>
+                                <p id="category-help">Ange kategori</p>
+                            </div>
                         </div>
 
                         <div class="content-flex forms-group2">
-                            <label for="date-id">Datum</label>
-                            <input type="date" id="date-id" name="date">
+                            <div class="form-group2-div1">
+                                <label for="date-id">Datum</label>
+                                <input type="date" id="date-id" name="date">
+                            </div>
                             <div class="button">Sök evenemang</div>
                         </div>
 

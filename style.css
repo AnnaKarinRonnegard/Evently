@@ -270,7 +270,7 @@ h3 {
 
     fieldset {
       width: 100%;
-       border: none;
+      border: none;
     }
     legend {
       background-color: var(--gray-100);
@@ -284,12 +284,14 @@ h3 {
       font-weight: var(--font-weight-bold);
     }
 
-    input, select {
+    input,
+    select {
+      width: 100%;
       padding: var(--spacing);
       margin-block-start: var(--margin-small);
       margin-block-end: var(--margin-medium);
     }
-    
+
     .section-forms {
       flex-direction: column;
       font-size: var(--font-size-small);
@@ -429,6 +431,45 @@ h3 {
       }
       :last-child {
         width: 3/5;
+      }
+    }
+  }
+}
+
+@media (min-width: 768px) {
+  .section-forms-container {
+    .section-forms-content {
+      .section-forms {
+        .forms-group1 {
+          align-items: last baseline;
+          flex-direction: row;
+          gap: var(--gap-medium);
+          margin-block-end: var(--margin-small);
+          .forms-group1-div1 {
+            width: 50%;
+            justify-self: flex-start;
+          }
+          .forms-group1-div2 {
+            width: 50%;
+            justify-self: flex-end;
+          }
+        }
+
+        .forms-group2 {
+          align-items: last baseline;
+          flex-direction: row;
+          gap: var(--gap-medium);
+          .form-group2-div1 {
+            width: 100%;
+          }
+          .button {
+            width: 13rem;
+            justify-self: flex-end;
+          }
+          input[name="date"] {
+            width: 100%;
+          }
+        }
       }
     }
   }
