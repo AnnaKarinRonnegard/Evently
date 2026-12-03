@@ -105,6 +105,11 @@ h3 {
   font-size: var(--font-size-medium-big);
 }
 
+:focus-visible {
+  outline: 0.2rem solid var(--pink-800);
+  outline-offset: 0.1rem;
+}
+
 .button {
   width: fit-content;
   word-wrap: nowrap;
@@ -224,6 +229,7 @@ h3 {
   margin: auto;
   grid-template-columns: 1fr;
   h1 {
+    margin-inline-end: var(--margin-medium);
     margin-block: var(--margin-medium-large);
   }
   .main-articel-div2 {
