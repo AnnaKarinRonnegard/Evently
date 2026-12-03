@@ -260,15 +260,14 @@ h3 {
   }
 }
 
-.fieldset {
-  background-color: var(--gray-100);
-  border: none;
-  width: 100%;
-}
-
-.form {
+.section-forms-container {
   width: min(100%, 1000px);
   margin: auto;
+  .fieldset {
+    background-color: var(--gray-100);
+    border: none;
+    width: 100%;
+  }
 }
 
 .main-section-card-container {
