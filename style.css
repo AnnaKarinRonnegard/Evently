@@ -645,7 +645,6 @@ h3 {
   }
   .footer-articel1-icons {
     width: fit-content;
-    padding: var(--spacing);
     gap: var(--gap-medium);
   }
 }
