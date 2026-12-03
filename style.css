@@ -417,7 +417,7 @@ h3 {
     text-align: center;
   }
   .main-footer-section {
-    margin-inline: var(--margin-medium);
+    gap: var(--gap-medium);
     flex-direction: column;
     align-items: center;
   }
@@ -590,6 +590,7 @@ h3 {
   .main-footer {
     padding-inline: var(--padding-medium);
     padding-block: calc(var(--padding-large) * 1.5);
+    gap: var(--gap-large);
     svg {
       width: 5rem;
       margin-inline-end: var(--margin-medium-large);
