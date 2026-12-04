@@ -509,6 +509,7 @@ h3 {
 @media (min-width: 768px) {
   .main-footer {
     display: flex;
+    gap: var(--gap-large);
   }
 }
 
