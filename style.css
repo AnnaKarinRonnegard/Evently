@@ -354,7 +354,7 @@ h3 {
       border-top-left-radius: calc(var(--spacing) * 2);
       border-top-right-radius: calc(var(--spacing) * 2);
       aspect-ratio: 5/3;
-      width:fit-content;
+      width: fit-content;
     }
     .heart {
       position: absolute;
@@ -591,8 +591,9 @@ h3 {
     padding-block: var(--padding-large);
     gap: calc(var(--gap-large) * 1.2);
     svg {
-      width: 5rem;
+      width: 6rem;
       margin-inline-end: var(--margin-medium);
+      margin-block: auto;
     }
     div {
       display: flex;
