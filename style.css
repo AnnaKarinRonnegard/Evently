@@ -485,7 +485,7 @@ h3 {
             justify-self: flex-end;
           }
           input[name="date"] {
-            width: 100%;
+            flex: 1;
           }
         }
       }
