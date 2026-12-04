@@ -644,10 +644,10 @@ h3 {
   *:nth-child(2) {
     width: 100%;
   }
+
   .footer-articel1-icons {
-    margin-block-start: var(--margin-small);
-    width: fit-content;
-    gap: var(--gap-medium);
+    margin-block: auto;
+    width: 10rem;
   }
 }
 
