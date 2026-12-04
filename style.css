@@ -590,10 +590,9 @@ h3 {
 @media (min-width: 1024px) {
   .main-footer {
     padding-block: var(--padding-large);
-    gap: calc(var(--gap-large) * 1.2);
+    gap: calc(var(--gap-large) * 1.5);
     svg {
       width: 6rem;
-      margin-inline-end: var(--margin-medium);
       margin-block: auto;
     }
     div {
