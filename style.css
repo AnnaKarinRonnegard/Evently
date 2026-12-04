@@ -223,7 +223,7 @@ h3 {
   width: 100dvw;
 }
 
-.main-articel-container {
+.main-hero-container {
   padding: var(--padding-large);
   width: min(100%, 1000px);
   margin: auto;
@@ -232,7 +232,7 @@ h3 {
     margin-inline-end: var(--margin-medium);
     margin-block: var(--margin-medium-large);
   }
-  .main-articel-div2 {
+  .main-hero-eyebrow {
     width: fit-content;
     padding-block: var(--spacing);
     padding-inline: var(--padding-medium);
@@ -241,7 +241,7 @@ h3 {
     background-color: oklch(from var(--gray-100) 96% c h);
     color: var(--purple-800);
   }
-  .main-articel-section-buttons {
+  .main-hero-section-buttons {
     margin-block: var(--margin-large);
     flex-direction: column;
     gap: var(--gap-medium);
@@ -254,7 +254,7 @@ h3 {
       color: var(--purple-800);
     }
   }
-  .main-articel-figures {
+  .main-hero-figures {
     gap: var(--gap-medium);
     img {
       border-radius: 0.5rem;
@@ -355,7 +355,7 @@ h3 {
       border-top-left-radius: calc(var(--spacing) * 2);
       border-top-right-radius: calc(var(--spacing) * 2);
       aspect-ratio: 5/3;
-      width: fit-content;
+      object-fit: cover;
     }
     .heart {
       position: absolute;
@@ -435,15 +435,15 @@ svg {
 }
 
 @media (min-width: 768px) {
-  .main-articel-container {
-    .main-articel-section-buttons {
+  .main-hero-container {
+    .main-hero-section-buttons {
       margin-block: var(--margin-medium);
       flex-direction: row;
       display: flex;
       width: 100%;
     }
   }
-  .main-articel-figures {
+  .main-hero-figures {
     img {
       border-radius: 0.5rem;
       width: 100%;
@@ -525,11 +525,11 @@ svg {
 }
 
 @media (min-width: 1024px) {
-  .main-articel-container {
+  .main-hero-container {
     margin-block-end: var(--margin-large);
     grid-template-columns: 1fr 1fr;
   }
-  .main-articel-figures {
+  .main-hero-figures {
     padding-block-start: var(--padding-large);
     gap: var(--gap-medium);
     width: 100%;
