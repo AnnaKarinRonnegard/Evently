@@ -645,6 +645,10 @@ h3 {
     width: 100%;
   }
 
+  .footer-logga {
+    margin-block: auto;
+  }
+
   .footer-articel1-icons {
     margin-block: auto;
     width: 10rem;
