@@ -348,10 +348,12 @@ h3 {
     border: solid 0.0625rem var(--gray-300);
     border-radius: calc(var(--spacing) * 2);
     .heart-image {
+      width: 100%;
       position: relative;
       display: inline-block;
     }
     img {
+      width: 100%;
       border-top-left-radius: calc(var(--spacing) * 2);
       border-top-right-radius: calc(var(--spacing) * 2);
       aspect-ratio: 5/3;
