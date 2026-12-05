@@ -323,7 +323,7 @@ h3 {
   width: min(100%, 1000px);
   padding: var(--padding-large);
   margin: auto;
-  .main-section-div1 {
+  .main-section-card-headline {
     margin-block-end: var(--margin-medium);
     align-items: center;
     width: 100%;
@@ -366,14 +366,14 @@ h3 {
       z-index: 10;
       color: white;
     }
-    .card-div1 {
+    .card-text {
       width: 100%;
       padding: var(--padding-medium);
       h2 {
         margin-block: var(--margin-medium);
         font-weight: var(--font-weight-bold);
       }
-      .card-div1-group {
+      .card-headline-group {
         align-items: center;
         width: 100%;
         .button-container {
@@ -387,7 +387,7 @@ h3 {
           background-color: var(--gray-100);
           font-weight: var(--font-weight-bold);
         }
-        .div2 {
+        .card-date {
           color: var(--purple-800);
           width: 10rem;
         }
