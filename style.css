@@ -255,6 +255,7 @@ h3 {
     }
   }
   .main-hero-figures {
+    display: flex;
     gap: var(--gap-medium);
     img {
       border-radius: 0.5rem;
@@ -262,6 +263,7 @@ h3 {
       object-fit: cover;
     }
     .figure-group {
+      display: flex;
       gap: var(--gap-medium);
     }
   }
@@ -446,23 +448,26 @@ h3 {
     }
   }
   .main-hero-figures {
+    width: 100%;
+    display: flex;
+    gap: var(--gap-medium);
     img {
-      border-radius: 0.5rem;
-      width: 100%;
       height: 100%;
+      object-fit: cover;
     }
-    *:first-child {
-      width: 50%;
+    :first-child {
+      width: 60%;
     }
-    .figure-group {
-      gap: var(--gap-medium);
-      width: 50%;
-      *:first-child {
-        width: 2/5;
-      }
-      *:last-child {
-        width: 3/5;
-      }
+  }
+  .figure-group {
+    width: max-content;
+    display: flex;
+    gap: var(--gap-medium);
+    :first-child {
+      width: 60%;
+    }
+    :last-child {
+      width: 100%;
     }
   }
 }
