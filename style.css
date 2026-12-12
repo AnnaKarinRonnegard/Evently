@@ -383,9 +383,27 @@ h3 {
           margin-inline: 0;
           padding-block: var(--spacing);
           padding-inline: var(--padding-small);
-          color: var(--purple-800);
-          background-color: var(--gray-100);
           font-weight: var(--font-weight-bold);
+        }
+        .konsert-color {
+          background-color: var(--purple-100);
+          color: var(--purple-800);
+        }
+        .marknad-color {
+          background-color: var(--emerald-100);
+          color: var(--emerald-800);
+        }
+        .worhshop-color {
+          background-color: var(--orange-100);
+          color: var(--orange-800);
+        }
+        .familj-color {
+          background-color: var(--pink-100);
+          color: var(--pink-800);
+        }
+        .sport-color {
+          background-color: var(--blue-100);
+          color: var(--blue-800);
         }
         .card-date {
           color: var(--purple-800);
