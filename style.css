@@ -151,6 +151,7 @@ h3 {
 
 .header {
   padding: var(--padding-large);
+  padding-block-end: var(--padding-medium);
   width: min(100dvw, 1000px);
   margin: auto;
 }
@@ -165,7 +166,7 @@ h3 {
 }
 
 .nav-log {
-  padding-inline-start: var(--padding-small);
+  padding-inline: var(--padding-small);
   width: fit-content;
   gap: var(--gap-small);
   align-items: center;
@@ -196,6 +197,9 @@ h3 {
 }
 
 @media (min-width: 1024px) {
+  .header {
+    padding-block-end: var(--padding-large);
+  }
   .nav {
     .nav-bar {
       font-size: var(--font-size-small);
